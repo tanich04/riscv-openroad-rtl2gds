@@ -1,0 +1,18 @@
+# Generated implementation artifacts
+build/
+reports/
+gds/
+
+# Simulator output
+*.vvp
+*.vcd
+
+# Logs and temporary files
+*.log
+*.rpt~
+*.tmp
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
