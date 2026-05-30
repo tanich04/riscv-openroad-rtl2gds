@@ -1,0 +1,8 @@
+==========================================================================
+OpenROAD Sample Report: Antenna Check
+Design: picorv32
+==========================================================================
+
+Found 0 antenna violations.
+
+NOTE: Sample/demo result. Regenerate with `make route`.

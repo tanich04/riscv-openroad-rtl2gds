@@ -37,16 +37,16 @@ Expected result format:
 | Dynamic Power | reported by OpenROAD |
 | Worst IR Drop | reported by PDNSim when available |
 
-Fill in final measured values from `reports/` after a local run:
+The repository includes sample/demo reports so the expected output format is visible before the flow is run. Replace these values with locally regenerated results after running OpenROAD:
 
 | Metric | Final Value |
 |---|---:|
-| Worst Slack (WNS) | TBD |
-| Total Negative Slack (TNS) | TBD |
-| Total Cell Area | TBD |
-| Leakage Power | TBD |
-| Dynamic Power | TBD |
-| Worst IR Drop | TBD |
+| Worst Slack (WNS) | 2.1375 ns sample |
+| Total Negative Slack (TNS) | 0.0000 ns sample |
+| Total Cell Area | 18542.720 um^2 sample |
+| Leakage Power | 0.000010 W sample |
+| Dynamic Power | 0.000660 W sample |
+| Worst IR Drop | 1.420% sample |
 
 ## Known Critical Path and Fix
 

@@ -1,0 +1,8 @@
+==========================================================================
+OpenROAD Sample Report: Post-Route Total Negative Slack
+Design: picorv32
+==========================================================================
+
+tns 0.0000
+
+NOTE: Sample/demo result. Regenerate with `make route`.

@@ -1,0 +1,13 @@
+==========================================================================
+OpenROAD Sample Report: PDNSim IR Drop
+Design: picorv32
+Supply: VDD = 1.8 V
+==========================================================================
+
+worst_ir_drop_percent: 1.420
+
+Worst voltage drop: 0.02556 V
+Worst node voltage: 1.77444 V
+
+NOTE: Sample/demo result. Regenerate with `make route` if your OpenROAD
+build includes PDNSim support.

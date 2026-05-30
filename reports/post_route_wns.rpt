@@ -1,0 +1,11 @@
+==========================================================================
+OpenROAD Sample Report: Post-Route Worst Slack
+Design: picorv32
+Corner: sky130_fd_sc_hd__tt_025C_1v80
+Clock: core_clk, Period: 20.000 ns
+==========================================================================
+
+worst slack 2.1375
+
+NOTE: Sample/demo result. Regenerate with `make route` on a machine with
+OpenROAD and Sky130 installed for real signoff-style numbers.

@@ -1,0 +1,17 @@
+==========================================================================
+OpenROAD Sample Report: Post-Route Hold Timing
+Design: picorv32
+==========================================================================
+
+Startpoint: regs[1]$_DFF_P_
+Endpoint: regs[2]$_DFF_P_
+Path Group: core_clk
+Path Type: min
+
+  data arrival time        0.4210
+  data required time       0.1500
+  slack                    0.2710
+
+No hold violations found in this sample report.
+
+NOTE: Sample/demo result. Regenerate with `make route`.

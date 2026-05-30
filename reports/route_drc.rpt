@@ -1,0 +1,9 @@
+==========================================================================
+OpenROAD Sample Report: Detailed Route DRC
+Design: picorv32
+==========================================================================
+
+Total wire length: sample
+Total violations: 0
+
+NOTE: Sample/demo result. Regenerate with `make route`.

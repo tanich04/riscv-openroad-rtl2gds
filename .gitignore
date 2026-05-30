@@ -1,7 +1,12 @@
-# Generated implementation artifacts
-build/
-reports/
-gds/
+# Generated implementation artifacts.
+# Keep README/sample artifacts so GitHub shows the expected output folders.
+build/*
+!build/README.md
+reports/*
+!reports/README.md
+!reports/*.rpt
+gds/*
+!gds/README.md
 
 # Simulator output
 *.vvp
